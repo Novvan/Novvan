@@ -1,10 +1,10 @@
 # Hi, I'm Ian
 
-**Product Engineer & Technical Product Manager**
+**Product Engineer** | Technical Product Lead at Argon Global Tech
 
 I turn business goals into work engineers can build, and I can build it too. Eight years in software, from AAA games to banking.
 
-- **Now:** Technical Product Lead at Argon Global Tech, working on embedded finance
+- **Now:** leading technical product for embedded finance
 - **Before:** banking products at itti, and EA Sports NHL and Gears of War through Globant
 - **Open to** product engineer and product manager roles, remote or relocation
 - **Based in** Buenos Aires, Argentina. Dual Argentine and German citizen, full EU work eligibility
